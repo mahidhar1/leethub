@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
 | [0771-jewels-and-stones](https://github.com/mahidhar1/leethub/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mahidhar1/leethub/tree/master/0345-reverse-vowels-of-a-string) |
 | [0771-jewels-and-stones](https://github.com/mahidhar1/leethub/tree/master/0771-jewels-and-stones) |
 ## Two Pointers
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/mahidhar1/leethub/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/mahidhar1/leethub/tree/master/0204-count-primes) |
 ## Enumeration
 |  |
