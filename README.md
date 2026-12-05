@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/mahidhar1/leethub/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/mahidhar1/leethub/tree/master/0204-count-primes) |
+| [0372-super-pow](https://github.com/mahidhar1/leethub/tree/master/0372-super-pow) |
 ## Enumeration
 |  |
 | ------- |
@@ -48,4 +49,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/mahidhar1/leethub/tree/master/0204-count-primes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/mahidhar1/leethub/tree/master/0372-super-pow) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/mahidhar1/leethub/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/mahidhar1/leethub/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
