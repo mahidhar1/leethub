@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
+| [0128-longest-consecutive-sequence](https://github.com/mahidhar1/leethub/tree/master/0128-longest-consecutive-sequence) |
 | [0771-jewels-and-stones](https://github.com/mahidhar1/leethub/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/mahidhar1/leethub/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/mahidhar1/leethub/tree/master/0204-count-primes) |
 ## Math
 |  |
@@ -61,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/mahidhar1/leethub/tree/master/0372-super-pow) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/mahidhar1/leethub/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
