@@ -10,11 +10,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/mahidhar1/leethub/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/mahidhar1/leethub/tree/master/0242-valid-anagram) |
 | [0771-jewels-and-stones](https://github.com/mahidhar1/leethub/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/mahidhar1/leethub/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mahidhar1/leethub/tree/master/0345-reverse-vowels-of-a-string) |
 | [0771-jewels-and-stones](https://github.com/mahidhar1/leethub/tree/master/0771-jewels-and-stones) |
 ## Two Pointers
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/mahidhar1/leethub/tree/master/0242-valid-anagram) |
 ## Counting
 |  |
 | ------- |
