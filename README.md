@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/mahidhar1/leethub/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/mahidhar1/leethub/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/mahidhar1/leethub/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
 | [0771-jewels-and-stones](https://github.com/mahidhar1/leethub/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/mahidhar1/leethub/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/mahidhar1/leethub/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/mahidhar1/leethub/tree/master/0204-count-primes) |
 ## Math
 |  |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
 | [0372-super-pow](https://github.com/mahidhar1/leethub/tree/master/0372-super-pow) |
 ## Euler's Totient Function
 |  |
@@ -69,4 +72,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/mahidhar1/leethub/tree/master/0128-longest-consecutive-sequence) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/mahidhar1/leethub/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
